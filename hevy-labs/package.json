@@ -1,0 +1,14 @@
+{
+  "name": "aura-lift-coach",
+  "version": "0.3.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node src/server.mjs",
+    "test": "node --test",
+    "demo": "node scripts/build-demo.mjs && node scripts/build-coach-demo.mjs"
+  }
+}

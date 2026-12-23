@@ -1,0 +1,8 @@
+.env
+.env.*
+!.env.example
+artifacts/
+node_modules/
+native/android/build/
+native/android/*.jks
+native/android/*.apk
